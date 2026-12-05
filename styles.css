@@ -1029,7 +1029,9 @@ html.menu-aberto{overflow:hidden}
    ========================================================= */
 .chip-sp{background:radial-gradient(circle at 32% 25%,#4ff08a 0%,#1ed760 50%,#139a43 100%);color:#0b0a08}
 .mg-cover img{aspect-ratio:1/1;object-position:50% 50%}
-.mg-hero .mu-hero-photo img{object-position:18% 40%}
+.mg-hero .mu-hero-photo img{object-position:45% 22%}
+.mg-portrait img{object-position:40% 30%}
+@media(max-width:980px){.mg-hero .mu-hero-photo img{object-position:42% 18%}}
 .mg-feature{background:radial-gradient(ellipse at 15% 30%,#d6249f12,transparent 55%),radial-gradient(ellipse at 85% 80%,#c9a66b14,transparent 60%),#0d0b09}
 .hm-text .hm-pull cite,.hm-pull cite{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .mg-musicas{background:var(--bg2)}
