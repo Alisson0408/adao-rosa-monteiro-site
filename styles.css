@@ -1023,3 +1023,32 @@ html.menu-aberto{overflow:hidden}
 .samba-card p{color:var(--muted);font-size:15.5px;max-width:380px;margin:0 auto}
 .samba-foot{text-align:center;color:#c3bbaf;font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.8vw,1.35rem);margin:40px auto 0;max-width:680px}
 @media(max-width:780px){.samba-grid{grid-template-columns:1fr}.samba-card{padding:34px 22px}}
+
+/* =========================================================
+   HOMENAGEM · Márcio Giovani (marcio-giovani.html) + destaque no index
+   ========================================================= */
+.chip-sp{background:radial-gradient(circle at 32% 25%,#4ff08a 0%,#1ed760 50%,#139a43 100%);color:#0b0a08}
+.mg-cover img{aspect-ratio:1/1;object-position:50% 50%}
+.mg-hero .mu-hero-photo img{object-position:18% 40%}
+.mg-feature{background:radial-gradient(ellipse at 15% 30%,#d6249f12,transparent 55%),radial-gradient(ellipse at 85% 80%,#c9a66b14,transparent 60%),#0d0b09}
+.hm-text .hm-pull cite,.hm-pull cite{display:block;margin-top:14px;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.mg-musicas{background:var(--bg2)}
+.mg-discos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.mg-disco{display:grid;grid-template-columns:150px 1fr;gap:26px;align-items:center;padding:24px;border:1px solid var(--line);background:linear-gradient(110deg,#1f1a12,#13110d);transition:border-color .4s,transform .4s}
+.mg-disco:hover{border-color:#c9a66b66;transform:translateY(-3px)}
+.mg-disco>img{width:150px;height:150px;object-fit:cover;border:1px solid #c9a66b40}
+.mg-capa-txt{width:150px;height:150px;display:grid;place-items:center;background:linear-gradient(160deg,#0f6b6b,#0a4747);border:1px solid #c9a66b40;color:#e8f6f4}
+.mg-capa-txt svg{width:64px;height:64px}
+.mg-disco h3{font-size:clamp(1.3rem,2vw,1.6rem);line-height:1.2;margin:0 0 14px}
+.mg-faixas{margin:0;padding-left:20px;color:#c3bbaf;font-size:15px;display:grid;gap:6px}
+.mg-faixas li::marker{color:var(--gold);font-family:var(--serif);font-style:italic}
+.mg-acoes{margin-top:34px;justify-content:center}
+.btn-sp .lbl b{white-space:normal}
+@media(max-width:980px){.mg-discos{grid-template-columns:1fr}}
+@media(max-width:620px){
+  .mg-disco{grid-template-columns:96px 1fr;gap:18px;padding:18px}
+  .mg-disco>img,.mg-capa-txt{width:96px;height:96px}
+  .mg-capa-txt svg{width:42px;height:42px}
+  .mg-acoes .btn{width:100%}
+  .mg-feature .hero-actions .btn{width:100%}
+}
