@@ -1093,3 +1093,4 @@ html.menu-aberto{overflow:hidden}
 .lv-ficha b{font-weight:500;color:var(--cream)}
 @media(max-width:860px){.lv-grid{grid-template-columns:1fr}.lv-ficha li{grid-template-columns:1fr;gap:4px}.lv-selo{right:-8px}}
 .lv-txt p{margin:0 0 18px}.lv-txt .lv-hoje-txt{margin-bottom:22px}
+.lv-simple{grid-template-columns:1fr;max-width:820px}
