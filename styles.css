@@ -1105,3 +1105,6 @@ html.menu-aberto{overflow:hidden}
 .mom-body .ev-creditos>div{grid-template-columns:130px 1fr;padding:9px 0}
 .mom-body .ev-creditos dd{font-size:14px}
 @media(max-width:620px){.mom-body .ev-creditos>div{grid-template-columns:1fr}}
+.ev-cred-link{color:var(--gold2);text-decoration:none;border-bottom:1px solid #c9a66b66;transition:color .3s,border-color .3s}
+.ev-cred-link:hover{color:var(--cream);border-color:var(--cream)}
+.ev-cred-link span{font-size:11px;letter-spacing:.08em;color:var(--muted);margin-left:2px}
