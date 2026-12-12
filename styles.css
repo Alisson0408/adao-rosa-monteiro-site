@@ -1094,3 +1094,14 @@ html.menu-aberto{overflow:hidden}
 @media(max-width:860px){.lv-grid{grid-template-columns:1fr}.lv-ficha li{grid-template-columns:1fr;gap:4px}.lv-selo{right:-8px}}
 .lv-txt p{margin:0 0 18px}.lv-txt .lv-hoje-txt{margin-bottom:22px}
 .lv-simple{grid-template-columns:1fr;max-width:820px}
+
+/* Créditos do evento (Festival da Consciência Negra · SP) */
+.ev-creditos{margin:18px 0 20px;padding:0;border-top:1px solid var(--line)}
+.ev-creditos>div{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
+.ev-creditos dt{font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);padding-top:3px}
+.ev-creditos dd{margin:0;color:var(--cream);font-size:15px;line-height:1.45}
+@media(max-width:620px){.ev-creditos>div{grid-template-columns:1fr;gap:3px}}
+.mom-body .ev-creditos{margin:14px 0 16px}
+.mom-body .ev-creditos>div{grid-template-columns:130px 1fr;padding:9px 0}
+.mom-body .ev-creditos dd{font-size:14px}
+@media(max-width:620px){.mom-body .ev-creditos>div{grid-template-columns:1fr}}

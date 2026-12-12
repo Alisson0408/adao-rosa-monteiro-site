@@ -133,6 +133,8 @@ var MUSICAL = {
       card.querySelector('h3').textContent = titulo;
       card.querySelector('.mom-tag').textContent = tag;
       card.querySelector('.mom-local').textContent = local;
+      var cred = ev.querySelector('.ev-creditos');
+      if (cred) card.querySelector('.mom-body').appendChild(cred.cloneNode(true));
       if (video) {
         var btn = document.createElement('button');
         btn.type = 'button'; btn.className = 'mom-play';
