@@ -1126,3 +1126,10 @@ html.menu-aberto{overflow:hidden}
 .jv-item p{color:var(--muted);font-size:15px;margin:0;text-align:center}
 @media(max-width:980px){.jv-hero .mu-hero-photo img{object-position:45% 0}}
 @media(max-width:780px){.page-juviano .nn-grid{gap:48px}}
+
+/* HOMENAGEM · Luiz Carlos, Raça Negra (luiz-carlos.html) + destaque no index */
+.lc-hero .mu-hero-photo img,.lc-portrait img{object-position:38% 50%}
+.lc-feature{background:radial-gradient(ellipse at 20% 30%,#1c5a6626,transparent 55%),radial-gradient(ellipse at 85% 80%,#c9a66b14,transparent 60%),#0d0b09}
+.lc-foto{max-width:860px;margin:0 auto;padding:12px;border:1px solid #c9a66b45;background:#0b0a08;box-shadow:0 40px 100px #000a}
+.lc-foto img{display:block;width:100%;height:auto}
+@media(max-width:980px){.lc-hero .mu-hero-photo img{object-position:38% 50%}}

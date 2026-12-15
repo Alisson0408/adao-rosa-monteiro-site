@@ -36,7 +36,7 @@
     { f: 'retrato-oficial',       cat: 'retratos',   legenda: 'Retrato' },
     { f: 'piano-branco',          cat: 'piano',      legenda: 'Piano branco' },
     { f: 'maos-yamaha',           cat: 'piano',      legenda: 'As mãos do pianista' },
-    { f: 'bastidores-raca-negra', cat: 'bastidores', legenda: 'Bastidores · Raça Negra & Amigos II' },
+    { f: 'bastidores-raca-negra', cat: 'bastidores', legenda: 'Com Luiz Carlos · Raça Negra & Amigos II' },
     { f: 'retrato-pb',            cat: 'retratos',   legenda: 'Retrato em preto e branco' },
     { f: 'maos-steinway',         cat: 'piano',      legenda: 'Mãos no Steinway & Sons' },
     { f: 'piano-de-cauda',        cat: 'piano',      legenda: 'Piano de cauda' },
