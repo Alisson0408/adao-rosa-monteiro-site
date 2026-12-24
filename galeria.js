@@ -20,7 +20,7 @@
     { id: 'EuI74Bw7zk0', titulo: '' },
     { id: '6G1SIEf_fkM', titulo: '' },
     { id: 'DjgCt1IcHGc', titulo: '' },
-    { id: '_S0MPkTmn0E', titulo: '' },
+    { id: '_S0MPkTmn0E', titulo: 'Duo Baru · Primavera Mineira · com Cláudia Morais' },
     { id: 'HSlPhtJmG4o', titulo: '' },
     { id: 'YfzwhfB6cLs', titulo: '' }
   ];
