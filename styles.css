@@ -1143,3 +1143,11 @@ html.menu-aberto{overflow:hidden}
 .cm-vids .od-facts{max-width:none}
 .cm-vids h3{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.2;margin:28px 0 0}
 @media(max-width:980px){.cm-vids{grid-template-columns:1fr}.cm-hero .mu-hero-photo img{object-position:76% 30%}}
+
+/* Mensagem de Ano Novo */
+.ano-novo{background:radial-gradient(70% 90% at 28% 45%,#c9a66b38,transparent 70%),linear-gradient(180deg,var(--bg),#1d1609 50%,var(--bg))}
+.ano-novo .latest-txt h2{font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:1.08;margin:18px 0 22px}
+.ano-novo .latest-txt h2 em{display:block;font-style:normal;font-size:1.7em;line-height:1;background:linear-gradient(180deg,var(--gold2),#a87a34);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ano-novo .latest-txt p{font-size:18px}
+.ano-novo .ano-novo-ass{margin-top:20px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold2)}
+.ano-novo .play{place-items:end center;padding-bottom:34px;background:linear-gradient(0deg,#000c,#0000 48%)}

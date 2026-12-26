@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=34">
+<link rel="stylesheet" href="styles.css?v=35">
 </head>
 <body>
 
@@ -111,6 +111,29 @@
       <div class="hero-badge"><small>Já se apresentou no</small><strong>Theatro Municipal de São Paulo</strong></div>
     </div>
   </div>
+</section>
+
+<!-- FELIZ ANO NOVO 2027: some sozinho depois de 10/01/2027 -->
+<section class="sec ano-novo" id="ano-novo" data-ate="2027-01-11T00:00:00-03:00">
+  <div class="wrap">
+    <article class="latest rv" style="margin-bottom:0">
+      <div class="phone" data-player>
+        <video playsinline preload="none" poster="assets/feliz-ano-novo-2027-poster.jpg">
+          <source src="assets/feliz-ano-novo-2027.mp4" type="video/mp4">
+        </video>
+        <button class="play" aria-label="Assistir à mensagem de Feliz Ano Novo 2027 de Adão Rosa Monteiro">
+          <span class="play-inner"><span class="play-circle"><svg viewBox="0 0 24 24" fill="#16110a"><path d="M6 4l14 8-14 8z"/></svg></span><span>Assistir · 33 s</span></span>
+        </button>
+      </div>
+      <div class="latest-txt">
+        <span class="eyebrow">Mensagem de Ano Novo</span>
+        <h2>Feliz Ano Novo! <em>2027</em></h2>
+        <p>Que não falte em sua casa música, nem motivo para sorrir. E que cada dia toque o seu coração.</p>
+        <p class="ano-novo-ass">Adão Rosa Monteiro</p>
+      </div>
+    </article>
+  </div>
+  <script>(function(s){if(Date.now()>=Date.parse(s.getAttribute('data-ate')))s.remove();})(document.getElementById('ano-novo'));</script>
 </section>
 
 <!-- MARQUEE -->
